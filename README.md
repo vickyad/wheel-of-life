@@ -5,10 +5,14 @@
 
 ## About this project
 
-TO DO 
+Wheel of Life is a personal development tool that helps you visualize and track the balance between different areas of your life.  
+The project is focused on **Test-Driven Development (TDD)** with React and TypeScript.
+
 
 ## Tools
-[![Tools](https://skills.thijs.gg/icons?i=react,ts,figma&theme=dark)](https://skills.thijs.gg)
+- **React**
+- **TypeScript** 
+- **NextJS**
 
 ## How to install and run the project
 After cloning the project, you can run:
